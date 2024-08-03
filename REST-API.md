@@ -6,7 +6,7 @@
 `POST /job`
 <br>
 
-**Request Body**
+#### Request Body
 ```json
 {
   "companyId": 1,
@@ -17,7 +17,7 @@
 }
 ```
 
-**Response Body: 201(성공)**
+#### Response Body: 201(성공)
 ```json
 {
   "id": 94,
@@ -29,7 +29,7 @@
 }
 ```
 
-**Response Body: 406**
+#### Response Body: 406
 ```json
 {
   "Fail": "해당 회사를 찾을 수 없습니다."
@@ -41,7 +41,7 @@
 `PUT /job/{id}`
 <br>
 
-**Request Body**
+#### Request Body
 ```json
 {
   "position": "프론트엔드 주니어 개발자",
@@ -51,7 +51,7 @@
 }
 ```
 
-**Response Body: 200(성공)**
+#### Response Body: 200(성공)
 ```json
 {
   "id": 94,
@@ -63,7 +63,7 @@
 }
 ```
 
-**Response Body: 406**
+#### Response Body: 406
 ```json
 {
   "Fail": "해당 채용공고를 찾을 수 없습니다."
@@ -75,14 +75,14 @@
 `DELETE /job/{id}`
 <br>
 
-**Response Body: 200(성공)**
+#### Response Body: 200(성공)
 ```json
 {
   "SUCCESS DELETE": 94
 }
 ```
 
-**Response Body: 406**
+#### Response Body: 406
 ```json
 {
   "Fail": "해당 채용공고를 찾을 수 없습니다."
@@ -94,9 +94,10 @@
 `GET /job/list`
 <br>
 
-**Parameters** `/job/list?page=1&size=3 (Default: page=1&size=10)`
+#### Parameters
+`/job/list?page=1&size=3 (Default: page=1&size=10)`
 
-**Response Body: 200(성공)**
+#### Response Body: 200(성공)
 ```json
 {
   "dtoList": [
@@ -139,7 +140,7 @@
 }
 ```
 
-**Response Body: 406**
+#### Response Body: 406
 ```json
 {
   "Fail": "Page index must not be less than zero"
@@ -151,9 +152,10 @@
 `GET /job/serach`
 <br>
 
-**Parameters** `/job/search?page=1&size=3&keyword=풀스택 (Default: page=1&size=10)`
+#### Parameters
+`/job/search?page=1&size=3&keyword=풀스택 (Default: page=1&size=10)`
 
-**Response Body: 200(성공)**
+#### Response Body: 200(성공)
 ```json
 {
   "dtoList": [
@@ -196,7 +198,7 @@
 }
 ```
 
-**Response Body: 406**
+#### Response Body: 406
 ```json
 {
   "Fail": "Page index must not be less than zero"
@@ -208,7 +210,7 @@
 `GET /job/detail`
 <br>
 
-**Response Body: 200(성공)**
+#### Response Body: 200(성공)
 ```json
 {
   "id": 92,
@@ -227,7 +229,7 @@
 }
 ```
 
-**Response Body: 406**
+#### Response Body: 406
 ```json
 {
   "Fail": "해당 채용공고를 찾을 수 없습니다."
@@ -239,7 +241,7 @@
 `POST /application`
 <br>
 
-**Request Body**
+#### Request Body
 ```json
 {
   "jobPostingId": 83,
@@ -247,7 +249,7 @@
 }
 ```
 
-**Response Body: 201(성공)**
+#### Response Body: 201(성공)
 ```json
 {
   "id": 23,
@@ -257,7 +259,7 @@
 }
 ```
 
-**Response Body: 406**
+#### Response Body: 406
 ```json
 {
   "Fail": "해당 채용공고에 이미 지원했습니다."
@@ -274,7 +276,7 @@
 }
 ```
 
-**Response Body: 500**
+#### Response Body: 500
 ```json
 {
   "Error": "서버에서 오류가 발생했습니다. 잠시 후 다시 시도해주세요."
@@ -286,9 +288,10 @@
 `GET /application/list/{userId}`
 <br>
 
-**Parameters** `/application/list/3?page=1&size=3 (Default: page=1&size=10)`
+#### Parameters
+`/application/list/3?page=1&size=3 (Default: page=1&size=10)`
 
-**Response Body: 200(성공)**
+#### Response Body: 200(성공)
 ```json
 {
   "dtoList": [
@@ -322,7 +325,7 @@
 }
 ```
 
-**Response Body: 406**
+#### Response Body: 406
 ```json
 {
   "Fail": "해당 유저를 찾을 수 없습니다."
