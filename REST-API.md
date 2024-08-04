@@ -1,4 +1,5 @@
-![원티드 프리온보딩 인턴십 API 명세](https://github.com/user-attachments/assets/fc9ac08c-cfb0-4aa7-8af1-f46b710b81a6)
+![원티드 프리온보딩 인턴십 API 명세](https://github.com/user-attachments/assets/b9fe7c7b-7f58-429b-9a2a-3ad2c280c9a7)
+
 <br>
 
 
