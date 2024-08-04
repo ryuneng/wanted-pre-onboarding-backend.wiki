@@ -1,4 +1,5 @@
-![원티드 프리온보딩 인턴십 API 명세](https://github.com/user-attachments/assets/b9fe7c7b-7f58-429b-9a2a-3ad2c280c9a7)
+![Swagger-UI](https://github.com/user-attachments/assets/61aea933-a246-456b-9c60-0e7f62af2ceb)
+
 
 <br>
 
