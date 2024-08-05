@@ -1,8 +1,6 @@
-![Swagger-UI](https://github.com/user-attachments/assets/61aea933-a246-456b-9c60-0e7f62af2ceb)
-
+![원티드 프리온보딩 인턴십 API 명세](https://github.com/user-attachments/assets/e864bda4-3b46-4dd9-a6ea-65babf49b909)
 
 <br>
-
 
 ## 1. 채용공고 등록
 `POST /job`
@@ -209,7 +207,7 @@
 <br>
 
 ## 5. 채용공고 상세 조회
-`GET /job/detail`
+`GET /job/detail/{id}`
 <br>
 
 #### Response Body: 200(성공)
