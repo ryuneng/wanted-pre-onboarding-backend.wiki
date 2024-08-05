@@ -35,6 +35,18 @@
   "Fail": "해당 회사를 찾을 수 없습니다."
 }
 ```
+```json
+{
+  "Fail": "채용 보상금은 0 이상의 정수만 입력 가능합니다."
+}
+```
+
+#### Response Body: 500
+```json
+{
+  "Error": "서버에서 오류가 발생했습니다. 잠시 후 다시 시도해주세요."
+}
+```
 <br>
 
 ## 2. 채용공고 수정
@@ -255,7 +267,7 @@
   "id": 23,
   "userName": "사용자1",
   "jobPostingId": 83,
-  "companyName": "잡코리아"
+  "companyName": "구글"
 }
 ```
 
@@ -299,7 +311,7 @@
       "id": 23,
       "userName": "사용자3",
       "jobPostingId": 83,
-      "companyName": "잡코리아"
+      "companyName": "구글"
     },
     {
       "id": 3,
